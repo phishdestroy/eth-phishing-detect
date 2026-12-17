@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-16T23:24:36.025852+00:00",
+  "checked_at": "2026-12-17T11:36:31.686190+00:00",
   "upstream": "MetaMask/eth-phishing-detect",
   "upstream_branch": "main",
-  "upstream_commit": "1ce2d16b17aa0b9bcbf599a46db22c2f74086b27",
+  "upstream_commit": "6707a1c53f5cf8ce27dd2d0ce8df77706555a499",
   "version": 1,
   "workflow_policy": "preserve fork workflows; never import upstream workflows"
 }
